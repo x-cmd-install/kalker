@@ -14,11 +14,11 @@ x install kalker
 
 ## Code insight
 
-Total: **20,270** lines of code across **50** files in the top 5 languages.
+Total: **20,404** lines of code across **51** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,954 | 367 | 1,223 | 27 |
+| Rust | 10,088 | 375 | 1,239 | 28 |
 | Json | 9,358 | 0 | 0 | 7 |
 | TypeScript | 184 | 23 | 15 | 2 |
 | Sh | 155 | 49 | 30 | 4 |
@@ -33,27 +33,27 @@ Total: **20,270** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.2.3` (2026-07-10)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-12
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 1,941 · **Forks**: 86 · **Open issues**: 126 · **Contributors**: 29
+- **Stars**: 1,941 · **Forks**: 86 · **Open issues**: 126 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 42 · **Open PRs**: 5 · **Closed issues**: 85 · **Open issues**: 41 · **Commits**: 626
+- **Releases**: 34 · **Merged PRs**: 43 · **Open PRs**: 4 · **Closed issues**: 85 · **Open issues**: 41 · **Commits**: 628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 1 | 1 |
-| last60d | 2026-10-12 | 0 | 0 | 4 | 0 | 1 | 1 |
-| 90d | 2026-09-12 | 0 | 1 | 5 | 1 | 2 | 1 |
-| last180d | 2026-06-14 | 1 | 4 | 5 | 2 | 5 | 9 |
-| 360d | 2025-12-16 | 1 | 8 | 5 | 3 | 7 | 13 |
-| last720d | 2024-12-21 | 2 | 11 | 5 | 4 | 11 | 24 |
+| 30d | 2026-11-12 | 0 | 1 | 0 | 0 | 1 | 3 |
+| last60d | 2026-10-13 | 0 | 1 | 3 | 0 | 1 | 3 |
+| 90d | 2026-09-13 | 0 | 1 | 4 | 0 | 2 | 3 |
+| last180d | 2026-06-15 | 1 | 5 | 4 | 2 | 5 | 11 |
+| 360d | 2025-12-17 | 1 | 9 | 4 | 3 | 7 | 15 |
+| last720d | 2024-12-22 | 2 | 12 | 4 | 4 | 11 | 26 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for kalker lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:49:22Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:49:58Z._
