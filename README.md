@@ -38,22 +38,22 @@ Total: **20,404** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,943 · **Forks**: 86 · **Open issues**: 126 · **Contributors**: 30
+- **Stars**: 1,944 · **Forks**: 87 · **Open issues**: 126 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 43 · **Open PRs**: 4 · **Closed issues**: 85 · **Open issues**: 41 · **Commits**: 628
+- **Releases**: 34 · **Merged PRs**: 43 · **Open PRs**: 5 · **Closed issues**: 85 · **Open issues**: 41 · **Commits**: 628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-22 | 0 | 1 | 3 | 0 | 1 | 3 |
-| 90d | 2026-09-22 | 0 | 1 | 4 | 0 | 2 | 3 |
-| last180d | 2026-06-24 | 1 | 4 | 4 | 2 | 4 | 10 |
-| 360d | 2025-12-26 | 1 | 9 | 4 | 3 | 7 | 15 |
-| last720d | 2024-12-31 | 2 | 12 | 4 | 4 | 11 | 26 |
+| 30d | 2026-11-22 | 0 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-23 | 0 | 1 | 4 | 0 | 1 | 3 |
+| 90d | 2026-09-23 | 0 | 1 | 5 | 0 | 2 | 3 |
+| last180d | 2026-06-25 | 1 | 4 | 5 | 2 | 4 | 10 |
+| 360d | 2025-12-27 | 1 | 9 | 5 | 3 | 7 | 15 |
+| last720d | 2025-01-01 | 2 | 12 | 5 | 4 | 11 | 26 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for kalker lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:13:27Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:46:44Z._
