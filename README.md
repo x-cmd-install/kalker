@@ -38,22 +38,22 @@ Total: **20,404** lines of code across **51** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,948 · **Forks**: 90 · **Open issues**: 126 · **Contributors**: 30
+- **Stars**: 1,948 · **Forks**: 90 · **Open issues**: 127 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 43 · **Open PRs**: 8 · **Closed issues**: 85 · **Open issues**: 41 · **Commits**: 628
+- **Releases**: 34 · **Merged PRs**: 43 · **Open PRs**: 8 · **Closed issues**: 86 · **Open issues**: 41 · **Commits**: 628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 4 | 0 | 0 | 2 |
-| last60d | 2026-10-30 | 0 | 1 | 7 | 0 | 1 | 3 |
-| 90d | 2026-09-30 | 0 | 1 | 7 | 0 | 1 | 3 |
-| last180d | 2026-07-02 | 1 | 4 | 8 | 1 | 4 | 10 |
-| 360d | 2026-01-03 | 1 | 9 | 8 | 3 | 7 | 15 |
-| last720d | 2025-01-08 | 2 | 12 | 8 | 4 | 11 | 26 |
+| 30d | 2026-11-30 | 0 | 1 | 4 | 1 | 0 | 2 |
+| last60d | 2026-10-31 | 0 | 1 | 7 | 1 | 1 | 3 |
+| 90d | 2026-10-01 | 0 | 1 | 7 | 1 | 1 | 3 |
+| last180d | 2026-07-03 | 1 | 4 | 8 | 2 | 4 | 10 |
+| 360d | 2026-01-04 | 1 | 9 | 8 | 4 | 7 | 15 |
+| last720d | 2025-01-09 | 2 | 12 | 8 | 5 | 11 | 26 |
 
 ## Release assets
 
@@ -62,6 +62,16 @@ Total: **20,404** lines of code across **51** files in the top 5 languages.
 | [kalker-linux](https://github.com/PaddiM8/kalker/releases/download/v2.2.3/kalker-linux) | 4.2 MiB | `other` |
 | [kalker-macOS.zip](https://github.com/PaddiM8/kalker/releases/download/v2.2.3/kalker-macOS.zip) | 1.2 MiB | `native/darwin/x64` |
 | [kalker-windows.msi](https://github.com/PaddiM8/kalker/releases/download/v2.2.3/kalker-windows.msi) | 2.2 MiB | `native/win/x64` |
+
+## Distribution status
+
+Reported by **28** distros on [repology.org](https://repology.org/project/kalker). **12** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.2.3` | ✅ latest |
+| Nix unstable | `2.2.3` | ✅ latest |
+| Alpine edge | `2.2.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -72,4 +82,4 @@ Install metadata for kalker lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:58:06Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:09:48Z._
