@@ -48,12 +48,12 @@ x install kalker
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 1 | 4 | 1 | 0 | 2 |
-| last60d | 2026-11-01 | 0 | 1 | 6 | 1 | 1 | 3 |
-| 90d | 2026-10-02 | 0 | 1 | 7 | 1 | 1 | 3 |
-| last180d | 2026-07-04 | 1 | 4 | 8 | 2 | 4 | 10 |
-| 360d | 2026-01-05 | 1 | 9 | 8 | 4 | 7 | 15 |
-| last720d | 2025-01-10 | 2 | 12 | 8 | 5 | 11 | 26 |
+| 30d | 2026-12-02 | 0 | 1 | 4 | 1 | 0 | 2 |
+| last60d | 2026-11-02 | 0 | 1 | 6 | 1 | 1 | 3 |
+| 90d | 2026-10-03 | 0 | 1 | 7 | 1 | 1 | 3 |
+| last180d | 2026-07-05 | 1 | 4 | 8 | 2 | 4 | 10 |
+| 360d | 2026-01-06 | 1 | 9 | 8 | 4 | 7 | 15 |
+| last720d | 2025-01-11 | 2 | 12 | 8 | 5 | 11 | 26 |
 
 ## Release 资产
 
@@ -62,6 +62,16 @@ x install kalker
 | [kalker-linux](https://github.com/PaddiM8/kalker/releases/download/v2.2.3/kalker-linux) | 4.2 MiB | `other` |
 | [kalker-macOS.zip](https://github.com/PaddiM8/kalker/releases/download/v2.2.3/kalker-macOS.zip) | 1.2 MiB | `native/darwin/x64` |
 | [kalker-windows.msi](https://github.com/PaddiM8/kalker/releases/download/v2.2.3/kalker-windows.msi) | 2.2 MiB | `native/win/x64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kalker) 上共有 **28** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.2.3` | ✅ latest |
+| Nix unstable | `2.2.3` | ✅ latest |
+| Alpine edge | `2.2.2` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +82,4 @@ kalker 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:13:12Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:41:29Z._
